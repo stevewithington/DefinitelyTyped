@@ -1,7 +1,7 @@
 {
     "private": true,
     "dependencies": {
-        "joi": "^17.3.0",
+        "joi": "^18.2.1",
         "knex": "^0.16.1",
         "objection": "^1.1.9"
     }
